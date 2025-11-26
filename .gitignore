@@ -1,0 +1,17 @@
+*.pth
+*.env
+*.ckpt
+*.docx
+*.pdf
+*.zip
+*log.txt
+*models.zip
+__pycache__/
+/build/
+/dist/
+/.pytest_cache/
+*.egg-info
+*.devcontainer
+*.DS_Store
+.env*
+!SMILES_Cheat_Sheet.pdf
